@@ -1,3 +1,4 @@
+# Hi there 👋
 **Software & systems engineer building LLM applications you can trust.** Vancouver, BC.
 
 For five years I've built and tested control systems where mistakes are expensive: robotic aseptic filling lines in pharma and avionics in aerospace. Now I bring the same habits to AI: measure everything, cite your sources, and design for the failure case.
